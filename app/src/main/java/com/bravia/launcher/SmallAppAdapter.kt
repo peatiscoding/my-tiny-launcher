@@ -26,7 +26,7 @@ class SmallAppAdapter(
     override fun onBindViewHolder(holder: ViewHolder, position: Int) {
         val app = apps[position]
         holder.icon.setImageDrawable(app.icon)
-        holder.label.text = app.label
+        holder.label.visibility = View.GONE
         holder.itemView.setOnClickListener { onClick(app) }
 
         holder.itemView.onFocusChangeListener = View.OnFocusChangeListener { v, hasFocus ->

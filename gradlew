@@ -62,6 +62,12 @@
 #
 ##############################################################################
 
+# Set JAVA_HOME if not already set (Homebrew OpenJDK 17)
+if [ -z "$JAVA_HOME" ] && [ -x "/opt/homebrew/opt/openjdk@17/libexec/openjdk.jdk/Contents/Home/bin/java" ]; then
+    JAVA_HOME="/opt/homebrew/opt/openjdk@17/libexec/openjdk.jdk/Contents/Home"
+    export JAVA_HOME
+fi
+
 # Attempt to set APP_HOME
 
 # Resolve links: $0 may be a link
