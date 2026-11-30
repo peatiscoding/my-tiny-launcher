@@ -42,6 +42,7 @@ class MainActivity : FragmentActivity() {
         "com.google.android.youtube.tv",
         "com.plexapp.android",
         "com.truevisions.android",
+        "com.truevisions.android.stg",
     )
 
     override fun onCreate(savedInstanceState: Bundle?) {
